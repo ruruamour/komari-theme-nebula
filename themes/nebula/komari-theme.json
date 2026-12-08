@@ -1,0 +1,84 @@
+{
+  "name": "Nebula · 星云",
+  "short": "nebula",
+  "description": "深空玻璃质感暗色监控主题：点阵世界地图、实时带宽曲线、环形仪表与完整历史图表 / Deep-space glass dark dashboard with dot-matrix world map, live bandwidth and ring gauges.",
+  "version": "1.0.0",
+  "author": "ruruamour",
+  "url": "https://github.com/ruruamour/komari-theme-nebula",
+  "preview": "preview.webp",
+  "configuration": {
+    "type": "managed",
+    "name": {
+      "zh-CN": "Nebula 主题设置",
+      "en": "Nebula settings"
+    },
+    "data": [
+      {
+        "type": "title",
+        "name": {
+          "zh-CN": "外观",
+          "en": "Appearance"
+        }
+      },
+      {
+        "key": "accent",
+        "type": "select",
+        "options": "Aurora,Sunset,Emerald,Mono",
+        "default": "Aurora",
+        "name": {
+          "zh-CN": "强调色",
+          "en": "Accent palette"
+        },
+        "help": {
+          "zh-CN": "Aurora 青紫 / Sunset 橙粉 / Emerald 青绿 / Mono 银灰",
+          "en": "Aurora cyan-violet, Sunset orange-pink, Emerald green-teal, Mono silver"
+        }
+      },
+      {
+        "key": "showMap",
+        "type": "switch",
+        "default": true,
+        "name": {
+          "zh-CN": "显示世界地图",
+          "en": "Show world map"
+        }
+      },
+      {
+        "key": "defaultView",
+        "type": "select",
+        "options": "grid,list",
+        "default": "grid",
+        "name": {
+          "zh-CN": "默认视图",
+          "en": "Default view"
+        },
+        "help": {
+          "zh-CN": "访客首次打开时的节点展示方式（之后会记住访客的选择）",
+          "en": "Initial node layout for first-time visitors"
+        }
+      },
+      {
+        "key": "showPrice",
+        "type": "switch",
+        "default": true,
+        "name": {
+          "zh-CN": "显示价格与到期标签",
+          "en": "Show price & expiry tags"
+        }
+      },
+      {
+        "key": "backgroundImage",
+        "type": "string",
+        "default": "",
+        "name": {
+          "zh-CN": "背景图片 URL",
+          "en": "Background image URL"
+        },
+        "help": {
+          "zh-CN": "留空使用星云渐变背景",
+          "en": "Leave empty for the nebula gradient"
+        }
+      }
+    ]
+  }
+}
